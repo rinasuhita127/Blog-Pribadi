@@ -1,0 +1,344 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(96, 98, 118);
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    align-items: center;
+}
+
+.judul{
+    margin-left: 10px;
+    font-family: fantasy;
+    font-size: 20px;
+    color: white;
+}
+
+#burger{
+    font-size: 25px;
+    cursor: pointer;
+    margin-left: 10px;
+    color: white;
+}
+
+#burger:hover{
+    color: rgb(0, 0, 61);
+}
+
+.menu{
+    margin-left: 10px;
+    padding: 15px;
+}
+
+.menu a {
+    display: block;
+    padding: 8px;
+    font-size: small;
+    color:rgb(5, 0, 61);
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #dfdfdf;
+}
+
+.menu a.active{
+    background-color: #dfdfdf;
+}
+
+.menu i {
+    margin-right: 10px;
+}
+
+.sidebar{
+    width: 200px;
+    flex-shrink: 0;
+    height: calc(100vh - 50px);
+    box-shadow: 1px 0 8px -2px;
+    position: fixed;
+    top: 50px;
+    overflow-y: auto;
+    background-color: rgb(200, 202, 225);
+}
+
+.sidebar.tutup{
+    display: none;
+    margin-left: 0;
+}
+
+.foto{
+    margin-left: 40px;
+    margin-top: 20px;
+    width: 20vh;
+    border-radius: 100%;
+}
+
+.nama{
+    font-size: small;
+    font-weight: bold;
+    text-align: center;
+}
+
+.prodi{
+    text-align: center;
+    font-size: small;
+}
+
+.main{
+    display: flex;
+    font-family: "Trirong", serif;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    margin-left: 200px;
+    padding: 70px 20px 20px;
+    transition: 0.3s;
+}
+
+.sidebar.sidebar.tutup + .content{
+    margin-left: 0;
+}
+
+.kategori-blog{
+    margin-left: 20px;
+}
+
+.sosmed-kontak{
+    text-align: center;
+    font-size: small;
+}
+
+.sosmed{
+    margin-left: 10px;
+}
+
+.sosmed a{
+    color:rgb(0, 5, 61);
+}
+
+.sosmed a:hover{
+    color: rgb(108, 108, 108);
+}
+
+.card {
+    width: 200px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    margin-top: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: 0.3s;
+}
+
+.card img:hover{
+    transform: scale(1.1);
+}
+
+.card-body {
+    padding: 15px;
+    font-size: small;
+}
+
+.card-body pk{
+    font-size: small;
+    color: grey;
+}
+
+.card:hover{
+    border: 2px solid rgb(200, 202, 225);
+    border-radius: 12px;
+}
+
+.galeri {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.biodata{
+    display: flex;
+}
+
+.biodata img{
+    width: 35vh;
+    object-fit: contain;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+
+.biodata table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.biodata td:first-child {
+    color: rgb(0, 0, 61);
+}
+
+.biodata tr:hover td {
+    background-color: #dfdfdf;
+}
+
+.lanjutan li{
+    margin-left: 20px;
+}
+
+.pendidikan{
+    font-size: small;
+    padding: 10px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+.pendidikan img{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.sekolah{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.sekolah:hover{
+    transition: 0.3s;
+    background-color:#dfdfdf;
+    border-radius: 10px;
+}
+
+pk1{
+    font-size: small;
+    color: grey;
+}
+
+pk2{
+    font-size: small;
+    padding: 1px 10px;
+    background-color:rgb(206, 255, 206) ;
+    color: darkgreen;
+    border-radius: 100px;
+}
+
+.pengalaman{
+    padding: 10px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+.pengalaman img{
+    width: 15vh;
+    border-radius: 10px;
+}
+
+.link-pengalaman{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.link-pengalaman:hover{
+    background-color:#dfdfdf;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.pengalaman p{
+    font-weight: bold;
+}
+
+.pengalaman pp{
+    font-size: small;
+}
+
+.dispendukcapil img{
+    width: 80vh;
+}
+
+.dispendukcapil td:first-child{
+    font-weight: bold;
+}
+
+.dispendukcapil li{
+    margin: 20px;
+}
+
+.dokumentasi{
+    display: flex;
+}
+
+.dokumentasi img{
+    width: 40vh;
+    padding: 2px;
+}
+
+.detail-org table, .detail-org td{
+    border: 1px solid grey;
+    border-collapse: collapse;
+    padding: 5px;
+}
+
+.detail-org td:first-child{
+    font-weight: bold;
+}
+
+.eecom img{
+    width: 100vh;
+}
+
+.eecom li{
+    margin-left: 20px;
+}
+
+.imb img{
+    width: 100vh;
+}
+
+.imb li{
+    margin-left: 20px;
+}
+
+.ig{
+    display: flex;
+}
+
+.ig img{
+    width: 35vh;
+    padding: 5px;
+}
+
+.p-kuliah, .p-mandiri{
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+.p-kuliah a{
+    text-decoration: none;
+    color: rgb(5, 0, 61);
+}
+
+.p-kuliah a:hover{
+    color: grey;
+}
