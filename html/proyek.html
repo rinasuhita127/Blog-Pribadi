@@ -11,46 +11,18 @@
 <body>
     <div class="container">
         <div class="navbar">
-            <i class="fa-solid fa-bars" id="burger" onclick="toggleSidebar()"></i>
             <div class="judul">Blog Pribadi</div>
+
+            <div class="menu">
+                <a href="../index.html"><i class="fa-solid fa-home"></i>Beranda</a>
+                <a href="tentang-saya.html"><i class="fa-solid fa-user"></i>Tentang Saya</a>
+                <a href="pendidikan.html"><i class="fa-solid fa-graduation-cap"></i>Pendidikan</a>
+                <a href="pengalaman.html"><i class="fa-solid fa-briefcase"></i>Pengalaman</a>
+                <a href="proyek.html" class="active"><i class="fa-solid fa-folder-open"></i>Proyek</a>
+            </div>
         </div>
 
         <div class="main">
-            <div class="sidebar">
-                <div class="profile">
-                    <img class="foto" src="../asset/square.png"><br>
-                    <div class="nama">Rina Suhita</div>
-                    <div class="prodi">Teknik Informatika</div><br>
-                   
-                </div>
-        
-                <div class="menu">
-                    <a href="../index.html"><i class="fa-solid fa-home"></i>Beranda</a>
-                    <a href="tentang-saya.html"><i class="fa-solid fa-user"></i>Tentang Saya</a>
-                    <a href="pendidikan.html"><i class="fa-solid fa-graduation-cap"></i>Pendidikan</a>
-                    <a href="pengalaman.html"><i class="fa-solid fa-briefcase"></i>Pengalaman</a>
-                    <a href="proyek.html" class="active"><i class="fa-solid fa-folder-open"></i>Proyek</a>
-                </div>
-                
-                <br>
-
-                <div class="sosmed-kontak">
-                    <p>Sosial Media & Kontak:</p>
-                </div>
-
-                <div class="sosmed">
-                    <a href="https://www.instagram.com/rinasht_/"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://x.com/rinasuhita12"><i class="fa-brands fa-x-twitter"></i></a>
-                    <a href="https://github.com/rinasuhita127"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/rina-suhita-a092a5386/"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="https://www.facebook.com/profile.php?id=100088507014751"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="https://www.youtube.com/@rinasuhita"><i class="fa-brands fa-youtube"></i></a>
-                    <a href="https://www.tiktok.com/@rnstt01"><i class="fa-brands fa-tiktok"></i></a>
-                    <a href="https://wa.me/6285692433756"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="mailto:rinasuhita127@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-
             <div class="content">
                 <h1>Proyek</h1>
                 <pk1>Kumpulan proyek perkuliahan dan proyek mandiri yang telah saya kerjakan.</pk1>
@@ -77,21 +49,24 @@
                     <h2>Proyek Mandiri</h2>
                     <pk1>Belum ada</pk1>
                 </div>
-
-                <footer>
-                    <p>&copy; 2026 Rina Suhita | Blog Pribadi</p>
-                </footer>
                 
             </div>
         </div>
+        
+        <footer>
+            <div class="sosmed">
+                <a href="https://www.instagram.com/rinasht_/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/rinasuhita12"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://github.com/rinasuhita127"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/rina-suhita-a092a5386/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100088507014751"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.youtube.com/@rinasuhita"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@rnstt01"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://wa.me/6285692433756"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="mailto:rinasuhita127@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+                <p>&copy; 2026 Rina Suhita | Blog Pribadi</p>
+        </footer>
     </div>
-
-    </div>
-
-    <script>
-        function toggleSidebar(){
-            document.querySelector(".sidebar").classList.toggle("tutup");
-        }
-    </script>
 </body>
 </html>
